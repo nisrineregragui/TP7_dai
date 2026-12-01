@@ -33,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
     etat = "ALERTE" if res["alert"] else "normal"
     print(f"Probabilité de panne : {round(res['failure_probability'] * 100)} % ({etat})")
     return 0
-
+#
 
 if __name__ == "__main__":
     sys.exit(main())
